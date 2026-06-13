@@ -1616,6 +1616,7 @@
   "nielsfaber/alarmo",
   "nielsfaber/scheduler-component",
   "nielstron/inteno_hass",
+  "niklasR/ha-hue-entertainment-sequencer",
   "nikolmedo/ClaudePulse",
   "niktest/solaredge_ev_charger_au",
   "nilisos/hass-lisios-bridge",
